@@ -1,0 +1,5 @@
+node_modules/
+maindb.json
+maindb.json.back
+maindb_old.json
+log.txt

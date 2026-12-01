@@ -1,0 +1,26 @@
+node:events:497
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE: address already in use :::22222
+    at Server.setupListenHandle [as _listen2] (node:net:1904:16)
+    at listenInCluster (node:net:1961:12)
+    at Server.listen (node:net:2063:7)
+    at Server.listen.Server.attach (C:\Users\ivadi\OneDrive\Desktop\L3MON-main\node_modules\socket.io\lib\index.js:273:9)
+    at new Server (C:\Users\ivadi\OneDrive\Desktop\L3MON-main\node_modules\socket.io\lib\index.js:59:17)
+    at Function.Server [as listen] (C:\Users\ivadi\OneDrive\Desktop\L3MON-main\node_modules\socket.io\lib\index.js:44:41)
+    at Object.<anonymous> (C:\Users\ivadi\OneDrive\Desktop\L3MON-main\index.js:27:20)
+    at Module._compile (node:internal/modules/cjs/loader:1469:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)
+    at Module.load (node:internal/modules/cjs/loader:1288:32)
+Emitted 'error' event on Server instance at:
+    at emitErrorNT (node:net:1940:8)
+    at process.processTicksAndRejections (node:internal/process/task_queues:82:21) {
+  code: 'EADDRINUSE',
+  errno: -4091,
+  syscall: 'listen',
+  address: '::',
+  port: 22222
+}
+
+Node.js v20.18.0
