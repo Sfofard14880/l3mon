@@ -24,7 +24,9 @@ global.clientManager = clientManager;
 global.apkBuilder = apkBuilder;
 
 // spin up socket server
-let client_io = IO.listen(app);
+const http = require('http');
+const server = http.createServer(app);
+let client_io = IO.listen(server);
 
 client_io.sockets.pingInterval = 30000;
 client_io.on('connection', (socket) => {
@@ -65,7 +67,7 @@ client_io.on('connection', (socket) => {
 
 
 // get the admin interface online
-app.listen(CONST.web_port);
+server.listen(CONST.web_port);
 
 /* 
 *   
